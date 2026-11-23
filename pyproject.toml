@@ -1,0 +1,4 @@
+[tool.pytest.ini_options]
+# Lets tests import both the package and the sample generator without installing.
+pythonpath = ["."]
+testpaths = ["tests"]
